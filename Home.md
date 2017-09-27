@@ -85,6 +85,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <a name="annotateur"></a>
 4. Annotateur
+     
      4.1 Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
     
      4.2 Il doit pouvoir visualiser les annotations existantes d'une catégorie donnée et les textes correspondants.
