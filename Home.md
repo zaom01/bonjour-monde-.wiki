@@ -85,17 +85,13 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <a name="annotateur"></a>
 4. Annotateur
-    <code width="100%">
+    <code width="200%"></code>
     4.1. Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
-
     4.2. Il doit pouvoir visualiser les annotations existantes d'une catégorie donnée et les textes correspondants. 
-
     4.3. Il doit pouvoir supprimer une annotation existante.
-
     4.4. Il doit pouvoir ajouter une nouvelle annotation à partir d'un texte sélectionné.
-
     4.5. Plusieurs annotations peuvent être associées au même texte.
-    </code>
+    
 
 
 <a name="lecteur"></a>
