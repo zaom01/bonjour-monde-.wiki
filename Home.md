@@ -44,7 +44,8 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 <a name="fonctionnement"></a>
 1. Fonctionnement général
 
-    1.1 L’application doit être disponible sur le web.
+    1.1 L’application doit être disponible 
+          sur le web.
 
     1.2 L’application doit prendre en compte les différents problèmes d’accès concurrent.
 
@@ -73,7 +74,8 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
     3.1. Il doit pouvoir définir le corpus à annoter (téléverser ses documents).
 
-    3.2  Les fichiers ajoutés au projet sont soit des fichiers texte .txt soit des fichiers xml .xmi produits par l'outil cTakes.
+    3.2  Les fichiers ajoutés au projet sont soit des fichiers texte .txt 
+         soit des fichiers xml .xmi produits par l'outil cTakes.
 
     3.3. Il doit pouvoir définir les catégories du projet.
 
